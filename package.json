@@ -12,7 +12,7 @@
     "import-key": "bash scripts/import-key.sh"
   },
   "dependencies": {
-    "ethers": "^6.17.0"
+    "ethers": "^6.18.0"
   },
   "engines": {
     "node": ">=18.0.0"
